@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <title>C1 - Recensement GLPI</title>
+</head>
+<body>
+    <nav id="sidebar">
+    <a href="../index.html" class="nav-link">Retour Accueil</a>
+</nav>
+    <main>
+        <section id="intro" class="visible">
+            <h1>C1 - Recensement</h1>
+            <p>Recensement et identification des ressources numériques via l'outil de gestion de parc GLPI.</p>
+        </section>
+        <section id="chap1">
+            <h2>compétence</h2>
+            <p> Recensement et identification des ressources numériques.</p>
+        </section>
+        <section id="chap2">
+            <h2>Installation de l’agent</h2>
+            <p>Installer l'agent glpi sur la machine cible via <a href="https://github.com/glpi-project/glpi-agent/releases">github</a>
+            
+            ensuite effectuer la commande</p>
+            <pre><code>sudo perl glpi-agent-1.17-linux-installer.pl</code></pre>
+        </section>
+        <section id="chap3">
+            <h2>Configuration de l'agent</h2>
+            <p>Une fois installé, l'agent doit être pointé vers l'adresse IP ou le domaine de l'instance GLPI.</p>
+            <pre><code>Installing glpi-agent v1.17...gl
+glpi-agent is about to be installed as service
+
+##ip ou url de GLPI 
+Provide an url to configure GLPI server:
+>  ip ou domaine
+
+Provide a path to configure local inventory run or leave it empty:
+>
+
+Provide a tag to configure or leave it empty:
+>
+Applying configuration...
+Enabling glpi-agent service...
+</code></pre>
+        </section>
+    </main>
+</body>
+</html>

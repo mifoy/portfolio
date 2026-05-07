@@ -1,0 +1,194 @@
+  /* Extra Light */
+  @font-face {
+    font-family: 'Source Sans Pro';
+    src: url('fonts/SourceSansPro-ExtraLight.ttf') format('truetype');
+    font-weight: 200;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'Source Sans Pro';
+    src: url('fonts/SourceSansPro-ExtraLightItalic.ttf') format('truetype');
+    font-weight: 200;
+    font-style: italic;
+  }
+
+  /* Light */
+  @font-face {
+    font-family: 'Source Sans Pro';
+    src: url('fonts/SourceSansPro-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'Source Sans Pro';
+    src: url('fonts/SourceSansPro-LightItalic.ttf') format('truetype');
+    font-weight: 300;
+    font-style: italic;
+  }
+
+  /* Regular */
+  @font-face {
+    font-family: 'Source Sans Pro';
+    src: url('fonts/SourceSansPro-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'Source Sans Pro';
+    src: url('fonts/SourceSansPro-Italic.ttf') format('truetype');
+    font-weight: 400;
+    font-style: italic;
+  }
+
+  /* Semibold */
+  @font-face {
+    font-family: 'Source Sans Pro';
+    src: url('fonts/SourceSansPro-Semibold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'Source Sans Pro';
+    src: url('fonts/SourceSansPro-SemiboldItalic.ttf') format('truetype');
+    font-weight: 600;
+    font-style: italic;
+  }
+
+  /* Bold */
+  @font-face {
+    font-family: 'Source Sans Pro';
+    src: url('fonts/SourceSansPro-Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'Source Sans Pro';
+    src: url('fonts/SourceSansPro-BoldItalic.ttf') format('truetype');
+    font-weight: 700;
+    font-style: italic;
+  }
+
+  /* Black */
+  @font-face {
+    font-family: 'Source Sans Pro';
+    src: url('fonts/SourceSansPro-Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'Source Sans Pro';
+    src: url('fonts/SourceSansPro-BlackItalic.ttf') format('truetype');
+    font-weight: 900;
+    font-style: italic;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+background: no-repeat url("img/moon_and_sea_pixel_art_background/5.png");  }
+  main {
+    margin-left: 10%;
+    margin-right: 10%;
+    padding: 30px;
+    background-color: #000000c2;
+    color: #F4F3F2;
+    
+  }
+  p {
+    font-size: 25px;
+  }
+  h1 {
+    font-size: clamp(10px, 2.125em, 100px);
+    display: flex;
+    text-align: start;
+  }
+
+  h2 {
+    background-color: rgb(40, 24, 51);
+    padding: .5em;
+    font-size: 16px;
+  }
+
+  .me + .proj {
+    margin-top: 15px;
+  }
+  .experience {
+    display: flex;
+    gap: 20px;
+  }
+
+  section+.experience {
+    margin-top: 20px;
+  }
+
+  section+.contact {
+    margin-top: 20px;
+  }
+
+  .experience section {
+    flex: 1;
+  }
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(43, 42, 42);
+    padding: .5em;
+    gap: 25px;
+
+  }
+
+  ul li {
+    list-style: none;
+    background-color: black;
+    padding: .5em;
+    border-radius: 5px;
+
+  }
+
+  .experience li {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .contact li {
+    border: none;
+  }
+
+  .contact ul {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    background-color: transparent;
+  }
+
+  .contact ul li {
+    padding: 0px;
+    background-color: transparent;
+    box-shadow: 3px 1px 5px rgb(0, 0, 0);
+    transition: transform 0.3s ease ;
+    overflow: hidden;
+
+  }
+
+.contact ul li a {
+  display: block;
+  background-color: transparent;
+}
+
+.contact ul li img {
+  display: block; /* même chose sur l'img */
+}
+  .linkedin:hover {
+    box-shadow: 0px 15px 20px rgb(37, 95, 241);
+    transform: perspective(9000px) rotateX(20deg);
+  }

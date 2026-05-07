@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <title>C1 - Recensement GLPI</title>
+</head>
+<body>
+    <nav id="sidebar">
+        <a href="../index.html" class="nav-link">Retour Accueil</a>
+        <a href="#intro" class="nav-link active">Introduction</a>
+        <a href="#install" class="nav-link">Installation</a>
+        <a href="#config" class="nav-link">Configuration</a>
+    </nav>
+    <main>
+        <section id="intro" class="visible">
+            <h1>C11 - Référencement des services en ligne de l’organisation et mesure de leur visibilité</h1>
+            <p>Google analytics est un outil qui permet de mesurer la visibilité d’un site web avec un suivi du nombre de visiteurs, et du pays de connexion.
+</p>
+</section>
+
+
+    <section id="chap1">
+        <h2>mise en place</h2>
+        <p>
+            Google analytics est un outil qui permet de mesurer la visibilité d’un site web avec un suivi du nombre de visiteurs, et du pays de connexion.
+
+Pour le mettre en place on se connecte avec son compte google sur tag manager (https://tagmanager.google.com/?hl=fr#/home) et on crée un compte. Ainsi, à l'issue de la création, on aura un code qu’il faudra simplement copier coller dans le head et body de notre page.
+</p>
+<p>a coller en haut de head</p>
+<pre><code>
+   &lt;!-- Google Tag Manager --&gt;
+    &lt;script&gt;(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-MJKXWG7G');&lt;/script&gt;
+    &lt;!-- End Google Tag Manager --&gt;
+</code></pre>
+
+<p>en haut de body</p>
+<pre><code>
+  &lt;!-- Google Tag Manager (noscript) --&gt;
+  &lt;noscript&gt;&lt;iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MJKXWG7G"
+  height="0" width="0" style="display:none;visibility:hidden"&gt;&lt;/iframe&gt;&lt;/noscript&gt;
+  &lt;!-- End Google Tag Manager (noscript) --&gt;
+</code></pre>
+    </section>
+
+    <section id="conclusion">
+      <p>Après un certain laps de temps, les données sur google analytics seront mise à jour, pour nous permettre d'observer les passages sur notre site.
+</p>
+    </section>
+
+           
+
+    </main>
+</body>
+</html>

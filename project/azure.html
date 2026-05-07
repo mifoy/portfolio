@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <title>C1 - Recensement GLPI</title>
+</head>
+<body>
+    <nav id="sidebar">
+        <a href="../index.html" class="nav-link">Retour Accueil</a>
+        <a href="#intro" class="nav-link active">Introduction</a>
+        <a href="#install" class="nav-link">Installation</a>
+        <a href="#config" class="nav-link">Configuration</a>
+    </nav>
+    <main>
+        <section id="intro" class="visible">
+            <h1>C17 - Azure</h1>
+            <p>Dans le cadre de notre groupe, nous avons eu l’opportunité d’héberger notre site en ligne au travers de 3 différents services, Microsoft Azure, Github Pages ainsi que AlwaysData.
+Nous avons d’abord hébergé notre GLPI sur le service Azure, grâce à la configuration d’un compte avec Azure for Students: http://20.240.202.84/
+Nous avon également hébergé un site vitrine (landing page) grâce à Github Pages
+</p>
+        </section>
+        <section id="chap1">
+            <h2>github pages</h2>
+            <p>Github Pages: Nous devons d’abord faire un dépot git, y ajouter les documents html, css, js et les “push” au sein du dépôt, nous allons par suite passer par le service github pages et choisir la branche qu’on souhaite mettre en ligne puis github s’occupe de nous fournir un lien pour notre site mis en ligne.
+
+</p>
+           
+        </section>
+        <section id="chap2">
+           <h2>Always data</h2>
+           <p>AlwaysData: Nous devons d’abord créer un compte AlwaysData, créer un site web puis y téléverser nos documents dans /www, configurer éventuellement une base de données et enfin vérifier le site en allant sur internet.
+</p>
+        </section>
+        <section id="chap3">
+        <h2>Azure</h2>
+        <p>Grâce à l’offre Microsoft Azure for student nous avons 100 dollars de crédits offerts à la création de notre compte Microsoft Azure mais également d’avoir accès à des petites VM gratuites, nous avons simplement installer apache sur cette VM ainsi que d’y téléverser nos documents html, css, js et cette vm sera en continue ouverte, il suffira simplement d’aller sur l’adresse IP de la VM puis nous verrons notre site, c’est d’ailleur grâce à ce service que nous avons hébergé notre GLPI en ligne.
+</p>
+        </section>
+
+        <section id="chap4">
+            <h2>Apache</h2>
+            <p>Apache est un programme qui permet la création d’un serveur web, en d’autre mot il permet d’afficher une page si on met l’adresse ip de notre machine en navigateur. Pour cela, dans le cas de linux on fait la commande “sudo apt install apache2” pour installer notre serveur web apache. Les fichiers de notre serveur se situent ensuite dans /var/www/html, c’est le DocumentRoot de notre serveur web.
+</p>
+        </section>
+    <section id="conclusion"></section>
+    <p>Ces 3 services permettent d’héberger un site gratuitement sur internet, elles ont chacune leurs forces et faiblesses. GitHub pages est très simple et rapide mais n’est pas adapté à des grands sites, il n’y pas d'ailleurs pas de backend, mais reste une version idéale pour les sites statiques comme son Portfolio. AlwaysData quant à lui supporte les langages dynamiques comme Python ou PHP, bien que parfois difficile à configurer et avec une version gratuite limitée. Azure quant à lui est très puissant possède un support complet FrontEnd et BackEnd avec également des outils sécurisés pour surveiller, elle possède le plus de possibilités et de libertés mais une grande partie de ses outils nécessite de passer par le service payant.</p>
+    </main>
+</body>
+</html>
